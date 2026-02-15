@@ -1,0 +1,31 @@
+{
+  "name": "odrl-solidity-translator",
+  "version": "1.0.0",
+  "description": "",
+  "main": "ptpODRL.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": " cross-env NODE_ARG=$npm_config_name node --loader=ts-node/esm ptpODRL.ts"
+  },
+  "keywords": [
+    "ODRL",
+    "Access Control",
+    "ABAC"
+  ],
+  "author": "Chiara Luchini",
+  "license": "ISC",
+  "devDependencies": {
+    "cross-env": "^10.1.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.6.3"
+  },
+  "compilerOptions": {
+    "resolveJsonModule": true,
+    "esModuleInterop": true,
+    "allowImportingTsExtensions": true
+  },
+  "dependencies": {
+    "@types/node": "^22.9.0"
+  }
+}

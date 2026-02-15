@@ -1,0 +1,27 @@
+{
+    "termsOfUse": {
+        "@context": "http://www.w3.org/ns/odrl.jsonld",
+        "@type": "Offer",
+        "uid": "http://example.com/policy:6163",
+        "profile": "http://example.com/odrl:profile:10",
+        "permission": [
+            {
+                "target": "http://example.com/document:1234",
+                "assigner": "http://example.com/org:616",
+                "action": "write",
+                "constraint": [
+                    {
+                        "uid": "C1",
+                        "leftOperand": "project manager",
+                        "operator": "isPartOf",
+                        "dataType": "xsd:stringSet",
+                        "rightOperand": {
+                            "value": "role",
+                            "@type": "xsd:stringSet"
+                        }
+                    }
+                ]
+            }
+        ]
+    }
+}
