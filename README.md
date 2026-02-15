@@ -36,14 +36,14 @@ npm install
 
 
 ## :man_technologist: How to use <a name="how-to-use"/>
-    1. Place your ODRL JSON policy file in the project folder (example: example-policy.json).
-    2. Run the translator using Node.js / ts-node:
-        ```
-        npm start --name=filePath
-        ```
-        Replace filePath with the path to your JSON policy file.
+1. Place your ODRL JSON policy file in the project folder (example: example-policy.json).
+2. Run the translator using Node.js / ts-node:
+    ```
+    npm start --name=filePath
+    ```
+    Replace filePath with the path to your JSON policy file.
 
-    3. The generated Solidity contract will be saved in the ./contracts folder with the same base name as the JSON file.
+3. The generated Solidity contract will be saved in the ./contracts folder with the same base name as the JSON file.
 
 
 ## :computer: Technologies <a name="technologies"/>
